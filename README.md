@@ -1,9 +1,12 @@
-# <div align="center">Hello World! 👋</div>  
-  
+<img src="dry-github-readme-header-1280x320.png" alt="DryCreations">
 
-My name is Hayden, my pronouns are He/Him.  
-  
+I'm Dry. I teach high school. The rest of the time I make things with code.
 
-<div ><img src="https://github-readme-stats.vercel.app/api?username=DryCreations&show_icons=true&count_private=true&hide_border=true" align="center" style="width: 100%" /></div>  
+- Generative art, mostly in p5.js
+- Shaders and tools in Godot
+- Liberty Run, a roguelike built on the game of Go. Free demo: drycreations.itch.io/liberty-run
+- Dive, another game, early
 
-<div ><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DryCreations&hide_border=true&layout=compact" align="center" style="width: 100%" /></div>  
+Videos: youtube.com/@drycreations
+
+Art: instagram.com/drycreations.png
